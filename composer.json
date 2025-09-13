@@ -1,0 +1,16 @@
+{
+    "name": "moeinfox/mvc-project",
+    "authors": [
+        {
+            "name": "moein mahmodi",
+            "email": "moeinfox110@gmail.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "app\\": "app/"
+        }, 
+        "files": ["app/helper.php"]
+    },
+    "require": {}
+}
